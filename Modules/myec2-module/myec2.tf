@@ -8,7 +8,10 @@ owners           = ["amazon"]
     name   = "name"
     values = [var.aminame]
   }
-
+filter {
+    name = "architecture"
+    values = ["x86_64"]
+  }
 
 }
 
